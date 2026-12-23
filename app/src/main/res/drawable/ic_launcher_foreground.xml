@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Figura del ícono: una pantalla con una Z en zigzag (el salto entre canales). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M38,33h32a9,9 0,0 1,9 9v19a9,9 0,0 1,-9 9h-32a9,9 0,0 1,-9 -9v-19a9,9 0,0 1,9 -9z"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M47.25,75h13.5a2.25,2.25 0,0 1,0 4.5h-13.5a2.25,2.25 0,0 1,0 -4.5z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M42,45H66L42,58.5H66"
+        android:strokeWidth="5.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

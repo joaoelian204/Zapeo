@@ -1,0 +1,30 @@
+# Gradle / Android build
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+*.idsig
+captures/
+
+# Local machine config and signing
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+*.log
+
+# Local agent tooling
+.agent/
+.agents/
+.claude/
+.codex/
+.gemini/
+.opencode/
